@@ -10,7 +10,7 @@ Next, click on the toggle for crash reporting to enable it.  When enabled, it sh
 
 ![Options Screen](http://i66.tinypic.com/6xq79z.jpg)
 
-Crashes are reported the next time you open FiX3P after a crash.  When this occurs, a popup will appear like the one below:
+After a crash, it gets reported the next time you open FiX3P.  When this occurs, a popup will appear like the one below:
 
 ![Crash reported](http://i65.tinypic.com/16ow05.png)
 
