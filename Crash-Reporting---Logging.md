@@ -1,5 +1,0 @@
-FiX3P has a crash reporting + logging system as of version v0.4.0.  It is an opt-in feature and aims to be transparent with what information is reported.  This is done by posting crash reports to the issues section of GitHub and providing you a link to the opened issue.  A limitation of this system is that files you were working with cannot be automatically uploaded.  Therefore, it is recommended that you provide a link to the file(s) in the comments section of the issue.  
-
-Crash reporting can be opened by going to /settings.html on hosted instances (ie https://talenfisher.github.io/fix3p/settings.html).  If you are running the chrome extension, this can be accessed by right-clicking on the X3P icon and selecting options.
-
-
