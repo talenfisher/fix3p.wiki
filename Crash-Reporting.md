@@ -2,7 +2,7 @@ FiX3P has a crash reporting + logging system as of version v0.4.0.  It is an opt
 
 Crash reporting can be enabled by going to /settings.html on hosted instances (ie https://talenfisher.github.io/fix3p/settings.html).  If you are running the chrome extension, this can be accessed by right-clicking on the X3P icon and selecting options:
 
-![Options Menu](http://i67.tinypic.com/2h3y4w7.png)
+![Options Menu](https://user-images.githubusercontent.com/28938011/54835174-a68fff80-4c8f-11e9-83c8-b92cd03c9088.png)
 
 <br>
 
