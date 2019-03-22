@@ -8,7 +8,7 @@ Crash reporting can be enabled by going to /settings.html on hosted instances (i
 
 Next, click on the toggle for crash reporting to enable it.  When enabled, it should look like this:
 
-![Options Screen](http://i66.tinypic.com/6xq79z.jpg)
+![Options Screen](https://user-images.githubusercontent.com/28938011/54835227-bb6c9300-4c8f-11e9-9510-7f28a1329d0a.png)
 
 After a crash, it gets reported the next time you open FiX3P.  When this occurs, a popup will appear like the one below:
 
