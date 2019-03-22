@@ -4,7 +4,9 @@ Crash reporting can be opened by going to /settings.html on hosted instances (ie
 
 ![Options Menu](http://i67.tinypic.com/2h3y4w7.png)
 
-Then, click on the toggle for crash reporting to enable it.  If it is enabled, it should look like this:
+<br>
+
+Next, click on the toggle for crash reporting to enable it.  When enabled, it should look like this:
 
 ![Options Screen](http://i66.tinypic.com/6xq79z.jpg)
 
