@@ -12,6 +12,6 @@ Next, click on the toggle for crash reporting to enable it.  When enabled, it sh
 
 After a crash, it gets reported the next time you open FiX3P.  When this occurs, a popup will appear like the one below:
 
-![Crash reported](http://i65.tinypic.com/16ow05.png)
+![Crash reported](https://user-images.githubusercontent.com/28938011/54835285-ce7f6300-4c8f-11e9-82ca-065e147764d2.png)
 
 If you believe a crash was mistakenly reported, please let me know in the comments section of the issue that was opened.
